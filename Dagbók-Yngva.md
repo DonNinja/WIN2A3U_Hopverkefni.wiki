@@ -1,3 +1,5 @@
 **24/11/17** Byrjuðum á verkefninu.
 
 **29/11/17** Við byrjuðum á verkefninu, settum upp IP addressu, DHCP og aðal domain controller.
+
+**01/12/17** Ég setti upp heimasvæði fyrir kennara til að geta sett kvótann sérstaklega fyrir þá. Ég gerði group policy til að installa google chrome og setti inn files til að getað sett group policy á chrome sjálft.
